@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipping and returns · RUVI Labs</title>
+<meta name="description" content="Free shipping across India, free replacement for transit damage, made-to-order returns policy.">
+<meta property="og:title" content="Nova by RUVI Labs">
+<meta property="og:description" content="A sculptural table lamp with a wave-cut shade that glows like amber. ₹3,499, ships across India.">
+<meta property="og:image" content="https://www.ruvilabs.in/nova-og.jpg">
+<meta property="og:url" content="https://www.ruvilabs.in/">
+<meta name="theme-color" content="#FAF6EB">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="hdr">
+  <a class="logo" href="index.html" aria-label="RUVI Labs home"><img src="logo-red.png" alt="RUVI Labs" width="51" height="40"></a>
+  <nav><a href="about.html">About</a><a class="ord" href="index.html#nova">Order</a></nav>
+</header>
+
+<main>
+<section class="page">
+  <h1>Shipping, damage and returns</h1>
+  <p class="intro">The short version: shipping is free, a lamp damaged in transit is replaced free, and because every Nova is made to order, we don't take change-of-mind returns.</p>
+
+  <h2>Ordering and payment</h2>
+  <p>Orders are placed on WhatsApp at +91 82371 33321. Once we confirm your order and dispatch date, you pay by UPI. We start printing after payment.</p>
+
+  <h2>Shipping</h2>
+  <p>Shipping is free anywhere in India. Every Nova is made to order, so we confirm your dispatch date on WhatsApp before you pay.</p>
+
+  <h2>Damaged in transit</h2>
+  <p>If your lamp arrives damaged, we'll send you a new one free of charge. To claim:</p>
+  <ul>
+    <li>Message us on WhatsApp within 48 hours of delivery.</li>
+    <li>Send an unedited unboxing video, recorded from opening the sealed box, plus photos of the damage.</li>
+  </ul>
+
+  <h2>Returns</h2>
+  <p>Each Nova is printed for you after you order, so we can't accept returns or exchanges if you change your mind. If you're unsure about size or colour, message us before ordering and we'll help.</p>
+
+  <h2>Care and safety</h2>
+  <ul>
+    <li>Use only a low-wattage LED bulb, like the 3 W bulb Nova is made for. Never use halogen or incandescent bulbs: PLA softens with heat.</li>
+    <li>Keep it away from direct sun and heaters. Indoor use only.</li>
+    <li>Dust with a soft, dry cloth. No water or cleaning sprays.</li>
+  </ul>
+
+  <h2>Your details</h2>
+  <p>We use your name, phone number and address only to make and deliver your order and to talk to you about it. We don't sell or share them, except with the courier delivering your lamp.</p>
+
+  <h2>Contact</h2>
+  <p>WhatsApp +91 82371 33321 · hello@ruvilabs.in</p>
+</section>
+</main>
+
+<footer>
+  <img src="logo-red.png" alt="RUVI Labs" width="72" height="56">
+  <div class="links">
+    <a href="about.html">About</a>
+    <a href="policies.html">Shipping &amp; returns</a>
+    <a href="mailto:hello@ruvilabs.in">hello@ruvilabs.in</a>
+    <a class="wa" href="#">WhatsApp +91 82371 33321</a>
+  </div>
+  <p>© 2026 RUVI Labs</p>
+</footer>
+
+<script>
+{
+  const WA = "https://wa.me/918237133321?text=" + encodeURIComponent("Hi RUVI Labs, I'd like to order Nova (₹3,499).");
+  document.querySelectorAll("a.wa").forEach(a => { a.href = WA; a.target = "_blank"; a.rel = "noopener"; });
+  const hdr = document.getElementById("hdr");
+  const onScroll = () => hdr.classList.toggle("line", window.scrollY > 10);
+  window.addEventListener("scroll", onScroll, {passive: true}); onScroll();
+}
+</script>
+</body>
+</html>
