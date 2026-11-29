@@ -6,7 +6,7 @@
 <title>Shipping and returns · RUVI Labs</title>
 <meta name="description" content="Free shipping across India, free replacement for transit damage, made-to-order returns policy.">
 <meta property="og:title" content="Nova by RUVI Labs">
-<meta property="og:description" content="A sculptural table lamp with a wave-cut shade that glows like amber. ₹3,499, ships across India.">
+<meta property="og:description" content="A sculptural table lamp with a wave-cut shade that glows like amber. ₹1,999, ships across India.">
 <meta property="og:image" content="https://www.ruvilabs.in/nova-og.jpg">
 <meta property="og:url" content="https://www.ruvilabs.in/">
 <meta name="theme-color" content="#FAF6EB">
@@ -18,9 +18,12 @@
 </head>
 <body>
 
+<p class="ann">Free shipping across India · Made to order</p>
+
 <header id="hdr">
   <a class="logo" href="index.html" aria-label="RUVI Labs home"><img src="logo-red.png" alt="RUVI Labs" width="51" height="40"></a>
-  <nav><a href="about.html">About</a><a class="ord" href="index.html#nova">Order</a></nav>
+  <nav><a class="dt" href="index.html#nova">Nova</a><a href="about.html">About</a><a class="dt" href="policies.html" aria-current="page">Shipping</a></nav>
+  <a class="ord" href="index.html#nova">Order</a>
 </header>
 
 <main>
@@ -60,19 +63,17 @@
 </main>
 
 <footer>
-  <img src="logo-red.png" alt="RUVI Labs" width="72" height="56">
-  <div class="links">
-    <a href="about.html">About</a>
-    <a href="policies.html">Shipping &amp; returns</a>
-    <a href="mailto:hello@ruvilabs.in">hello@ruvilabs.in</a>
-    <a class="wa" href="#">WhatsApp +91 82371 33321</a>
+  <div class="fcols">
+    <div><h4>Help</h4><a href="about.html">About us</a><a href="policies.html">Shipping &amp; returns</a><a href="mailto:hello@ruvilabs.in">Contact us</a></div>
+    <div><h4>Our promise</h4><span>Free shipping across India</span><span>Free replacement if damaged in transit</span><span>Printed to order, finished by hand</span><span>Made in India</span></div>
+    <div><h4>Order</h4><a class="wa" href="#">WhatsApp +91 82371 33321</a><a href="mailto:hello@ruvilabs.in">hello@ruvilabs.in</a><a href="https://www.instagram.com/ruvi.labs/" target="_blank" rel="noopener">Instagram @ruvi.labs</a><span>Pay by UPI once confirmed</span></div>
   </div>
-  <p>© 2026 RUVI Labs</p>
+  <div class="fbot"><span class="flogo"><img src="logo-red.png" alt="RUVI Labs" width="44" height="34"></span><span>© 2026 RUVI Labs</span></div>
 </footer>
 
 <script>
 {
-  const WA = "https://wa.me/918237133321?text=" + encodeURIComponent("Hi RUVI Labs, I'd like to order Nova (₹3,499).");
+  const WA = "https://wa.me/918237133321?text=" + encodeURIComponent("Hi RUVI Labs, I'd like to order Nova (₹1,999).");
   document.querySelectorAll("a.wa").forEach(a => { a.href = WA; a.target = "_blank"; a.rel = "noopener"; });
   const hdr = document.getElementById("hdr");
   const onScroll = () => hdr.classList.toggle("line", window.scrollY > 10);
